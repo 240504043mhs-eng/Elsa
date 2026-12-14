@@ -1,5 +1,5 @@
 
-// MOBILE NAVIGATION
+// MOBILE MENU
 
 const menuToggle = document.getElementById("menu-toggle");
 const navMenu = document.getElementById("nav-menu");
@@ -11,8 +11,10 @@ menuToggle.addEventListener("click", function () {
 
     if (navMenu.classList.contains("active")) {
         icon.classList.replace("fa-bars", "fa-xmark");
+        menuToggle.setAttribute("aria-label", "Tutup menu");
     } else {
         icon.classList.replace("fa-xmark", "fa-bars");
+        menuToggle.setAttribute("aria-label", "Buka menu");
     }
 });
 
@@ -26,6 +28,8 @@ navLinks.forEach(function (link) {
 
         const icon = menuToggle.querySelector("i");
         icon.classList.replace("fa-xmark", "fa-bars");
+
+        menuToggle.setAttribute("aria-label", "Buka menu");
     });
 });
 
@@ -40,6 +44,8 @@ document.addEventListener("click", function (event) {
 
         const icon = menuToggle.querySelector("i");
         icon.classList.replace("fa-xmark", "fa-bars");
+
+        menuToggle.setAttribute("aria-label", "Buka menu");
     }
 });
 
